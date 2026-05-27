@@ -1,0 +1,9 @@
+metric,value
+n_rows,2388.0
+n_columns,24.0
+duplicate_key,93.0
+duplicate_title,289.0
+edition_count_mean,20.700167504187604
+edition_count_median,7.0
+ratings_average_mean,3.973662220839477
+engagement_score_mean,1335.1865351629503
